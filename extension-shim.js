@@ -8,7 +8,8 @@
     manifest_version: 3,
     name: 'Xainy Music',
     description: 'Connects the Xainy Music web player to YouTube Music, Spotify and Discord.',
-    version: '0.5.0'
+    version: '0.5.0',
+    homepage_url: 'https://www.xainy.me'
   };
 
   const LYRIC_ORIGINS = [
