@@ -1,0 +1,5 @@
+{
+  "name": "Xainy Music",
+  "description": "Connects the Xainy Music web player to YouTube Music, Spotify and Discord.",
+  "requestFramePermissions": []
+}

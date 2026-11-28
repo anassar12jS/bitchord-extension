@@ -1,0 +1,16 @@
+{
+  "name": "xainy-music-extension",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Connects the Xainy Music web player to YouTube Music, Spotify and Discord.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -e \"import('node:fs').then(fs => { for (const f of ['popup.html','discord.html','grant.html','manifest.json','server.js','extension-shim.js']) { if (!fs.existsSync(f)) throw new Error('Missing ' + f); } console.log('Build verified'); })\"",
+    "lint": "node --check server.js && node --check extension-shim.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
